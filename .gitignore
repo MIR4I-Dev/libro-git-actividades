@@ -1,2 +1,4 @@
-#Ignorando el capitulo 3
-capitulos/capitulo3.txt
+#Ignorando los ficheros _a
+_a*
+!_ayuda.txt
+
